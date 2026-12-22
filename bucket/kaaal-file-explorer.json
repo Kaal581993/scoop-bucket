@@ -1,21 +1,15 @@
 {
-  "version": "2.2.0",
-  "description": "Cross-platform Rust + Qt 6/QML File Explorer with Greedy Low-TBW I/O, Drives/NTFS Recovery, Auto GitHub Ops, KDE Themes, System Cleaners, LAN Airdrop & All-in-One Studio",
+  "version": "2.5.0",
+  "description": "Cross-platform Rust + Qt 6/QML File Explorer with Booster Command Palette (Ctrl+K), Greedy Low-TBW I/O, Noise Cancel Studio, OBS Capture, Auto-Updater, Drives/NTFS Recovery, LAN Airdrop & All-in-One Studio",
   "homepage": "https://github.com/Kaal581993/KAAL-FILE-EXPLORER",
   "license": "MIT|Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Kaal581993/KAAL-FILE-EXPLORER/releases/download/v2.2.0/kaaal-file-explorer-2.2.0-windows-x86_64.zip",
-      "hash": "fce3942d7c6aa12e58a50d1855c38081128f624346872dff4a7c6fba6c36c3be",
+      "url": "https://github.com/Kaal581993/KAAL-FILE-EXPLORER/releases/download/v2.5.0/kaaal-file-explorer-2.5.0-windows-x86_64.zip",
+      "hash": "9dafc2e9e16486467695f376187cd457e0d80633f7cfd9ac19d3f65152b0fbd8",
       "bin": "kaaal-file-explorer.exe"
     }
   },
-  "shortcuts": [
-    [
-      "kaaal-file-explorer.exe",
-      "KaaL File Explorer"
-    ]
-  ],
   "checkver": "github",
   "autoupdate": {
     "architecture": {
